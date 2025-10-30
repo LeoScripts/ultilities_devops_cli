@@ -14,7 +14,7 @@ import (
 var checkportCmd = &cobra.Command{
 	Use:   "checkport",
 	Short: "Check your host ports",
-	Long: `Check your host ports opened or closed
+	Long: `Check your host ports opened or closed "similar to NMAP"
 		ex:
 			./yourApp checkport --h www.google.com --p 80,443,22,56,21
 

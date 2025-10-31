@@ -28,8 +28,9 @@ var printscreenCmd = &cobra.Command{
 		if site != "" {
 			utils.GetChromeScreenShot(site, 100)
 		}
+
 		if site == "" {
-			log.Println("required flag (--site) end your URL")
+			utils.CaptureDisplays()
 		}
 	},
 }

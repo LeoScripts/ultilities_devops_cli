@@ -60,9 +60,15 @@ go run main.go  password --s 10
 
 ## Printscreen of site
 
-necessary chrome instaled
+necessary there chrome instaled in your machine
 
--  run with flag
+- Print screen your
+
+```sh
+go run main.go printscreen
+```
+
+-  Print screen of site
 
 ```sh
 # ex: go run main.go printscreen --site www.google.com

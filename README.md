@@ -57,3 +57,14 @@ go run main.go password
 ```sh
 go run main.go  password --s 10
 ```
+
+## Printscreen of site
+
+necessary chrome instaled
+
+-  run with flag
+
+```sh
+# ex: go run main.go printscreen --site www.google.com
+go run main.go printscreen --site YOUR_SITE
+```

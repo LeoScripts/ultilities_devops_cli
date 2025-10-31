@@ -40,9 +40,20 @@ go run main.go checkport --h HOST --p PORT_1, PORT_2
 ## Epoch - timer unix
 
 - create epoch ex:
-
-			go run main.go epoch --n "31-10-2025 08:00:00"
-
+```sh
+go run main.go epoch --n "31-10-2025 08:00:00"
+```
 - converte epoch to human ex:
+```sh
+go run main.go epoch --c 1761897600
+```
+## Base64 password generate
 
-			go run main.go epoch --c 1761897600
+- run
+```sh
+go run main.go password
+```
+- with tag ex:
+```sh
+go run main.go  password --s 10
+```

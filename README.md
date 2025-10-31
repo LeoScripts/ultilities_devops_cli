@@ -36,3 +36,6 @@ Similar to nmap
 # ex: go run main.go checkport --h www.google.com --p 80,443,22,56,21
 go run main.go checkport --h HOST --p PORT_1, PORT_2
 ```
+
+## Epoch - timer unix
+convert number with count made since 1970

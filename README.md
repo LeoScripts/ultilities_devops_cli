@@ -38,4 +38,11 @@ go run main.go checkport --h HOST --p PORT_1, PORT_2
 ```
 
 ## Epoch - timer unix
-convert number with count made since 1970
+
+- create epoch ex:
+
+			go run main.go epoch --n "31-10-2025 08:00:00"
+
+- converte epoch to human ex:
+
+			go run main.go epoch --c 1761897600

@@ -14,9 +14,14 @@ import (
 var epochCmd = &cobra.Command{
 	Use:   "epoch",
 	Short: "Epoch - timer unixd",
-	Long: `Epoch - timer unix :
-
+	Long: `Epoch - timer unix
 	convert number with count made since 1970
+
+		create epoch ex:
+			go run main.go epoch --n "31-10-2025 08:00:00"
+		converte epoch to human ex:
+			go run main.go epoch --c 1761897600
+
 `,
 	Run: func(cmd *cobra.Command, args []string) {
 		epoch := cmd.Flag("c").Value.String()

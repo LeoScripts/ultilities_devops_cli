@@ -74,3 +74,11 @@ go run main.go printscreen
 # ex: go run main.go printscreen --site www.google.com
 go run main.go printscreen --site YOUR_SITE
 ```
+
+## Whois
+
+- run
+
+```sh
+go run main.go whois --host www.YOUR_DOMAIN.com.br
+```
